@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="app">
+        <section class="card">
+            <header class="hero">
+                <h1>Gerenciamento de clientes com CrudCrud</h1>
+                <p>Cadastre, liste e exclua clientes usando a API do CrudCrud</p>
+            </header>
+            <section class="form-grid">
+                <form id="endereco-form" class="form-grid">
+                    <fieldset class="form-section">
+                        <legend>Dados pessoais</legend>
+
+                        <div class="field">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" autocomplete="given-name"
+                                placeholder="Digite seu nome">
+                        </div>
+
+                        <div class="field">
+                            <label for="sobrenome">Sobrenome</label>
+                            <input type="text" id="sobrenome" name="sobrenome" autocomplete="family-name"
+                                placeholder="Digite seu sobrenome">
+                        </div>
+
+                        <div class="field field-wide">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" autocomplete="email"
+                                placeholder="nome@exemplo.com">
+                        </div>
+                        <div class="actions">
+                            <button id="save-button" type="submit" class="save-button">Salvar cadastro</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+            <section class="clientes">
+                <p id="mensagem" class="mensagem">Carregando clientes...</p>
+                <ul id="clientes"></ul>
+            </section>
+        </section>
+    </main>
+    <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>
